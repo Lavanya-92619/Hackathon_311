@@ -1,0 +1,4 @@
+googlecolablink:
+https://colab.research.google.com/drive/170ubcKTfxGGXquGgUviGKl5-zfnal_Wf?usp=sharing
+
+Above link describes the explanation and information about the operations and progress.
